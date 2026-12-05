@@ -27,5 +27,9 @@
 
 ## **Tanggal ( 2-Desember-2026 )**
 + Proses membuat flowchart
-+ Melanjutkan pengisian file `usulan-masalh.md`
++ Melanjutkan pengisian file [usulan-masalh.md](usulan-masalah.md)
 
+## **Tanggal ( 5-desember-2026)**
++ final flowchart yang sudah tertera pada file [rancangan.md](rancangan.md), di dalam file tersebut saya menambahkan hasil dari codingan saya yang sebelumnya saya jadikan percobaan sebelum menjadi program yang final. 
++ ada juga yang saya garap yaitu membuat apa saja fungsi yang akan saya buat nantinya, sebagian sudah selesai saya garap pada `kode non-final` yang terletak pada file [rancangan.md](rancangan.md).
++ saya juga menyicil membuat kata-kata pembuka pada file [pengujian.md](pengujian.md) atau bisa di katakan saya membuat wadahnya terlebih dahulu, agar gampang kemudian hari jika ingin memasukan hasil dari percobaan.

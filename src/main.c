@@ -1,5 +1,9 @@
 #include <stdio.h>
+#include <string>
 
-int main (){
-  printf("hello"); 
-}
+struct Barang(
+   int id;
+   char Nama[40];
+   int stok;
+   int batas_minimum;
+)

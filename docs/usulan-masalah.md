@@ -1,14 +1,13 @@
 ## Judul : Progam Monitoring Bahan Pokok Anak Kost
-## Nama : Rangga Darma Eka Saputra_ MKB_1A
 
-## **A.Ringkasan Masalah**
+## **A. Ringkasan Masalah**
 Sering terjadi di kalangan anak kost, yaitu kehabisan barang kebutuhan dasar seperti (Sabun Mandi, beras,
 deterjen, dan barang pokok yang lain) secara mendadak. Jadi tidak adanya monitoring  secara berkala, maka
 pengecekan hanya mengandalkan ingatan atau mengecek lemari/kamar mandi satu per satu sebelum pergi ke minimarket,
 sehingga sering terjadi lupa membeli barang yang habis atau justru membeli barang yang stoknya masih banyak. Pada
 akhirnya anak kost itu tidak menggunakan barang tersebut karena tokonya tutup atau hal yang lain.
 
-## **B.Pengguna**
+## **B. Pengguna**
 Program ini pada fokusnya yaitu untuk untuk seseorang yang mengelola kebutuhan pokoknya secara mandiri, tetapi
 pada progam ini saya berfokus untuk mahasiswa yang tinggal sendiri ( anak Kost ).
 
@@ -22,30 +21,31 @@ stok beras yang ia miliki sudah habis, dan beliau mengatakan juga bahwa :
 
 Itulah butki, mengapa saya mengusung ide ini.
 
-## **D.Solusi**
+## **D. Solusi**
 Dari permasalahn tersebut, saya membuat progam dalam bahasa C yang fungsi utama-nya yaitu sebagai pencatat
 invetaris pribadi pada anak kost. Program ini membantu anak kost dalam mengelola dan memperbarui sisa dari stok
 setiap kali barang dipakai atau dibeli, dan juga membarikan peringatan dalam status MENIPIS jika stok sudah batas
 minimum, dan juga kita bisa memilih berapa stok dari salah satu barang tersebut.
 
-## **E.Batasan**
+## **E. Batasan**
 Batasan pada sisten ini, agar tetap realistis dan sesuai cakupan tugas, sebagai berikut :
 1. Sistem ini tidak dapat menghitung sisa uang bulanan
 2. sistem ini juga hanya untuk monitoring barang pokok 
 3. Pengurangan stok tidak berjalan otomatis setiap hari, melainkan harus diperbarui secara manual oleh pengguna
 saat barang digunakan atau dibeli.
+4. Progam tidak akan tersimpan jika menutup atau me-akhiri program
 
-## **F.Rancangan Data**
+## **F. Rancangan Data**
 Pada Rancangan data saya akan menggunakan :
 1. id **char**          | penggunaan untuk kode nama barang (misal : M01 untuk Mie) 
 2. nama **char**        | penggunaan untuk nama barang itu sendiri (misal : sabun)
 3. stok **int**         | penggunaan untuk mengisi jumlah stok di setiap barang (misal : Mie --> '20')  
 4. batas_min **int**    | penggunaan untuk membatasi dan memberi peringatan apakah masih aman atau tidak stoknya.
 
-## **G.Rancangan Sorting**
+## **G. Rancangan Sorting**
 Menggunakan algoritma Bubble Sort secara ascending (dari nilai terkecil ke terbesar) berdasarkan atribut stok.
 Pengurutan ini bermanfaat agar pengguna dapat langsung melihat barang dengan sisa stok paling sedikit di urutan
 teratas sebagai daftar prioritas utama saat akan berbelanja.
 
-## **Rancangan Searching**
+## **H. Rancangan Searching**
 Pada program ini saya menggunakan searching untuk mencari suatu barang dengan menggunakan nama barang yang ingin kita cari, tujuan pencarian barang ini, untuk mengecek ketersedian barang dan sisa jumlah pada barang yang ingin kita cari, tanpa harus membaca semua tabelnya.
