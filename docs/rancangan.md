@@ -1,11 +1,16 @@
 ## Rancangan Proges
 
-## **1. Flowcard**
+## **1. Flowchart**
 Berikut adalah Flowchart dari progam yang akan saya bagun :
+
 ![Flowchart](flowchart_4.jpg)
 
+---
+
 ## **2. Rancangan Struct**
-Sturktur Struct yang saya buat dengan nama `struck barang` yaitu dengan mencantumkan :
+Sturktur Struct yang saya buat dengan nama `struck barang` yang kemudian di simpan ke dalam array di fungsi `main()`, dengan kapasitas 50 elemen (`data[50]`) lau  variabel perhitungan `jumlah` untuk pencatat total item stok yang aktif saat ini. :
+
+ 1. Struktur Data (`Dalam Bentuk Codingan`) 
 ```c
 struct Barang {
     int id;
@@ -14,18 +19,39 @@ struct Barang {
     int batas_min;
 };
 ```
+ 2. Struktur Data (`Struct barang`)
+  
++ `id (int)` : Kode pengenal unik berupa dua digit angka (10 sampai 99) sebagai pembeda antarbarang.
++ `nama (char[30])`: Atribut penampung nama barang dalam bentuk satu rangkaian kata tanpa spasi (hanya menerima huruf alfabet serta karakter garis bawah _, dengan batas maksimal 29 huruf).
+
+        | Indeks Array | Kode ID | Nama Barang | Data Stok | batasan Minimum |
+        | :--- | :--- | :--- | :--- | :--- |
+        | 0 | 11 | Beras_Premium | 1 | 2 |
+        | 1 | 23 | Mie_Instant | 15 | 5 |
+        | 2 | 35 | Sabun_Mandi | 4 | 1 |
+        | 3 | 42 | Pasta_Gigi | 3 | 1 |
+        | 4 | 58 | Minyak_Goreng | 1 | 2 |
+
++ `stok (int)`: Pencatat kuantitas atau jumlah sisa barang yang ada saat ini (dibatasi agar tidak bernilai negatif atau minimal 0).
++ `batas_min (int)`: Nilai ambang batas minimum stok sebagai acuan peringatan ketersediaan barang melalui pengecekan logika (data[i].stok <= data[i].batas_min).
+
+        | Aturan Logikanya | Keterangan Status |
+        | :--- | :--- |
+        | stok <= Batas_min | Menipis |
+        | Stok > Batas_min | Aman |
 
 ## **3. Daftar Fungsi**
 adapun fungsi yang akan saya  cantumkan di dalam program saya yaitu (di luar `main`) :
 | Nama | Type | Parameter | Tanggung jawab Fungsi |
 | :--- | :--- | :--- | :--- |
-| cariID | Int | struct Barang data[], int jumlah, int target | untuk mencari iD di dalam Array yang akan di gunakan pada fungsi- fungsi berikutnya |
+| cariID | Int | struct Barang data[], int jumlah, int target | untuk mencari `iD di dalam Array` yang akan di gunakan pada fungsi- fungsi berikutnya |
 | Tampilkan | Void | struct Barang data[], int jumlah | untuk menampilakn data yang telah di input sebelumya seperti menampilkan `ID` ` Nama_barang` `jumlah barang` `jumlah_minimal`|
-| tambah | Int | struct Barang data[], int jumlah | struct Barang data[], int jumlah + 1 |
-| ubahStok | void | struct Barang data[], int jumlah | Menambah atau mengurangi jumlah stok barang tertentu berdasarkan ID yang dipilih |
-| Urutkan | Void | struct Barang data[], int jumlah | Mengurutkan daftar barang dari stok paling sedikit ke terbanyak menggunakan algoritma Bubble Sort |
+| tambah | Int | struct Barang data[], int jumlah | `Menambah barang` atau memasukan barang baru ke dalam daftar barang |
+| ubahStok | void | struct Barang data[], int jumlah | `Menambah` atau `mengurangi` jumlah stok barang tertentu berdasarkan ID yang dipilih |
+| Urutkan | Void | struct Barang data[], int jumlah | `Mengurutkan` daftar barang dari stok paling sedikit ke terbanyak menggunakan algoritma `Bubble Sort` |
 | cari | Void |  struct Barang data[], int jumlah | Mencari dan menampilkan detail satu barang spesifik berdasarkan input ID dari pengguna |
 
+---
 
 ## **4. Kode non final**
 ```c
@@ -116,6 +142,8 @@ int main() {
     return 0;
 }
 ```
+
+---
 
 ## **kendala dan solusi**
 + **Kendala**

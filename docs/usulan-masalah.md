@@ -1,11 +1,11 @@
 ## Judul : Progam Monitoring Bahan Pokok Anak Kost
 
 ## **A. Ringkasan Masalah**
-Sering terjadi di kalangan anak kost, yaitu kehabisan barang kebutuhan dasar seperti (Sabun Mandi, beras,
-deterjen, dan barang pokok yang lain) secara mendadak. Jadi tidak adanya monitoring  secara berkala, maka
+Sering terjadi di kalangan anak kost, yaitu `kehabisan barang kebutuhan dasar` seperti (Sabun Mandi, beras,
+deterjen, dan barang pokok yang lain) `secara mendadak`. Jadi tidak adanya monitoring  secara berkala, maka
 pengecekan hanya mengandalkan ingatan atau mengecek lemari/kamar mandi satu per satu sebelum pergi ke minimarket,
-sehingga sering terjadi lupa membeli barang yang habis atau justru membeli barang yang stoknya masih banyak. Pada
-akhirnya anak kost itu tidak menggunakan barang tersebut karena tokonya tutup atau hal yang lain.
+sehingga sering terjadi `lupa membeli barang yang habis` atau justru membeli barang yang stoknya masih banyak. Pada
+akhirnya anak kost itu `tidak menggunakan barang tersebut` karena tokonya tutup atau hal yang lain.
 
 ## **B. Pengguna**
 Program ini pada fokusnya yaitu untuk untuk seseorang yang mengelola kebutuhan pokoknya secara mandiri, tetapi
@@ -23,17 +23,16 @@ Itulah butki, mengapa saya mengusung ide ini.
 
 ## **D. Solusi**
 Dari permasalahn tersebut, saya membuat progam dalam bahasa C yang fungsi utama-nya yaitu sebagai pencatat
-invetaris pribadi pada anak kost. Program ini membantu anak kost dalam mengelola dan memperbarui sisa dari stok
-setiap kali barang dipakai atau dibeli, dan juga membarikan peringatan dalam status MENIPIS jika stok sudah batas
-minimum, dan juga kita bisa memilih berapa stok dari salah satu barang tersebut.
+invetaris pribadi pada anak kost/ suatu individu. Program ini membantu anak kost dalam mengelola dan memperbarui sisa dari stok saat setiap kali barang dipakai atau dibeli, dan juga membarikan peringatan dalam status `MENIPIS` jika stok sudah sampai `batas minimum`, dan juga kita bisa memilih berapa stok dari salah satu barang tersebut.
 
 ## **E. Batasan**
 Batasan pada sisten ini, agar tetap realistis dan sesuai cakupan tugas, sebagai berikut :
-1. Sistem ini tidak dapat menghitung sisa uang bulanan
-2. sistem ini juga hanya untuk monitoring barang pokok 
+1. Sistem ini tidak dapat menghitung harga barang yang ingin di beli
+2. sistem ini juga hanya untuk `monitoring barang pokok` 
 3. Pengurangan stok tidak berjalan otomatis setiap hari, melainkan harus diperbarui secara manual oleh pengguna
 saat barang digunakan atau dibeli.
-4. Progam tidak akan tersimpan jika menutup atau me-akhiri program
+5. `Tidak bisa` menghapus daftar barang yang tercantum
+4. Progam `tidak akan tersimpan` jika menutup atau me-akhiri program
 
 ## **F. Rancangan Data**
 Pada Rancangan data saya akan menggunakan :
@@ -43,9 +42,9 @@ Pada Rancangan data saya akan menggunakan :
 4. batas_min **int**    | penggunaan untuk membatasi dan memberi peringatan apakah masih aman atau tidak stoknya.
 
 ## **G. Rancangan Sorting**
-Menggunakan algoritma Bubble Sort secara ascending (dari nilai terkecil ke terbesar) berdasarkan atribut stok.
+Menggunakan algoritma `Bubble Sort` secara ascending (dari nilai terkecil ke terbesar) berdasarkan atribut stok.
 Pengurutan ini bermanfaat agar pengguna dapat langsung melihat barang dengan sisa stok paling sedikit di urutan
 teratas sebagai daftar prioritas utama saat akan berbelanja.
 
 ## **H. Rancangan Searching**
-Pada program ini saya menggunakan searching untuk mencari suatu barang dengan menggunakan nama barang yang ingin kita cari, tujuan pencarian barang ini, untuk mengecek ketersedian barang dan sisa jumlah pada barang yang ingin kita cari, tanpa harus membaca semua tabelnya.
+Pada program ini saya menggunakan searching untuk mencari suatu barang dengan menggunakan nama barang yang ingin kita cari, tujuan pencarian barang ini, untuk `mengecek ketersedian barang` dan sisa jumlah pada barang yang ingin kita cari, tanpa harus `membaca semua tabelnya`.
