@@ -24,21 +24,21 @@ struct Barang {
 + `id (int)` : Kode pengenal unik berupa dua digit angka (10 sampai 99) sebagai pembeda antarbarang.
 + `nama (char[30])`: Atribut penampung nama barang dalam bentuk satu rangkaian kata tanpa spasi (hanya menerima huruf alfabet serta karakter garis bawah _, dengan batas maksimal 29 huruf).
 
-        | Indeks Array | Kode ID | Nama Barang | Data Stok | batasan Minimum |
-        | :--- | :--- | :--- | :--- | :--- |
-        | 0 | 11 | Beras_Premium | 1 | 2 |
-        | 1 | 23 | Mie_Instant | 15 | 5 |
-        | 2 | 35 | Sabun_Mandi | 4 | 1 |
-        | 3 | 42 | Pasta_Gigi | 3 | 1 |
-        | 4 | 58 | Minyak_Goreng | 1 | 2 |
+| Indeks Array | Kode ID | Nama Barang | Data Stok | batasan Minimum |
+| :--- | :--- | :--- | :--- | :--- |
+| 0 | 11 | Beras_Premium | 1 | 2 |
+| 1 | 23 | Mie_Instant | 15 | 5 |
+| 2 | 35 | Sabun_Mandi | 4 | 1 |
+| 3 | 42 | Pasta_Gigi | 3 | 1 |
+| 4 | 58 | Minyak_Goreng | 1 | 2 |
 
 + `stok (int)`: Pencatat kuantitas atau jumlah sisa barang yang ada saat ini (dibatasi agar tidak bernilai negatif atau minimal 0).
 + `batas_min (int)`: Nilai ambang batas minimum stok sebagai acuan peringatan ketersediaan barang melalui pengecekan logika (data[i].stok <= data[i].batas_min).
 
-        | Aturan Logikanya | Keterangan Status |
-        | :--- | :--- |
-        | stok <= Batas_min | Menipis |
-        | Stok > Batas_min | Aman |
+| Aturan Logikanya | Keterangan Status |
+| :--- | :--- |
+| stok <= Batas_min | Menipis |
+| Stok > Batas_min | Aman |
 
 ## **3. Daftar Fungsi**
 adapun fungsi yang akan saya  cantumkan di dalam program saya yaitu (di luar `main`) :
