@@ -167,7 +167,10 @@ void ubahStok(struct Barang data[], int jumlah) {
 
 
 void urutkan(struct Barang data[], int jumlah) {
-    struct Barang temp;
+     if (jumlah == 0) {
+        printf("\nBelum ada Stok terdaftar\n");
+        return;
+    }struct Barang temp;
     for (int i = 0; i < jumlah - 1; i++) {
         for (int j = 0; j < jumlah - i - 1; j++) {
             if (data[j].stok > data[j + 1].stok) {
@@ -185,8 +188,10 @@ void urutkan(struct Barang data[], int jumlah) {
 void cari(struct Barang data[], int jumlah) {
     int id;
     char enter;
-
-    while (1) {
+if (jumlah == 0) {
+        printf("\nBelum ada Stok terdaftar\n");
+        return;
+    } while (1) {
         printf("\nMasukkan ID yang dicari: ");
         int id_cari = scanf("%d%c", &id, &enter);
 
@@ -246,7 +251,7 @@ int main() {
 
     do {
         printf("\n=== KOSSTOCK (%d Barang) ===\n", jumlah);
-        printf("1. Lihat Stok\n2. Tambah Barang\n3. Ubah Stok\n4. Urutkan Stok\n5. Cari ID\n6. Keluar\n");
+        printf("1. Lihat Stok\n2. Tambah Barang\n3. Ubah Stok\n4. Urutkan Stok\n5. Cari barang (ID)\n6. Keluar\n");
         
 
         while (1) {
