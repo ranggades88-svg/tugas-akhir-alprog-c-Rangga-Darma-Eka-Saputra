@@ -67,7 +67,7 @@ Saat pertama kali dijalankan, program otomatis memuat 5 data barang awal (`Beras
 
 ## Video Presentasi
 
-+ Link Vidio penjelasan (Max.3 menit ) : [`*https://youtu.be/hSH4oLGHqhY?si=vX9nFGIlJE6HlylD*`]
++ Link Vidio penjelasan (Max.3 menit ) : [Youtube penjelsan](https://youtu.be/hSH4oLGHqhY?si=vX9nFGIlJE6HlylD)
 
 ---
 
