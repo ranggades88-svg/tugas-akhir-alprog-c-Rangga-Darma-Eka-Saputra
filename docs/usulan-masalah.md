@@ -27,12 +27,13 @@ invetaris pribadi pada anak kost/ suatu individu. Program ini membantu anak kost
 
 ## **E. Batasan**
 Batasan pada sisten ini, agar tetap realistis dan sesuai cakupan tugas, sebagai berikut :
-1. Sistem ini tidak dapat menghitung harga barang yang ingin di beli
-2. sistem ini juga hanya untuk `monitoring barang pokok` 
+1. tidak bisa mencari barang menggunakan kata kunci nama.
+2. Nama barang dan batas minimal stok (`batas_mi`) tidak bisa diubah setelah ditambahkan.
 3. Pengurangan stok tidak berjalan otomatis setiap hari, melainkan harus diperbarui secara manual oleh pengguna
 saat barang digunakan atau dibeli.
-5. `Tidak bisa` menghapus daftar barang yang tercantum
-4. Progam `tidak akan tersimpan` jika menutup atau me-akhiri program
+4. `Tidak bisa` menghapus daftar barang yang tercantum.
+5. Progam `tidak akan tersimpan` jika menutup atau me-akhiri program.
+6. Nama barang tidak mendukung spasi dan angka: Wajib menggunakan `garis bawah (_)` sebagai pengganti spasi dan menolak input karakter angka.
 
 ## **F. Rancangan Data**
 Pada Rancangan data saya akan menggunakan :
