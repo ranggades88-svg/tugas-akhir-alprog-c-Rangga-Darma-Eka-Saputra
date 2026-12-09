@@ -38,14 +38,9 @@ Seluruh implementasi program berada di file utama (`main.c`):
 Program **KOSSTOCK** dikompilasi dan diuji pada lingkungan pengembangan berikut:
 + **Perangkat & Editor:** Sistem Operasi Windows menggunakan editor **Visual Studio Code** (terminal PowerShell) dengan compiler **MinGW GCC** (`gcc.exe`).
 + **Lokasi File & Struktur Proyek:** Kode sumber utama disimpan di dalam direktori `src/main.c`, berdampingan dengan folder dokumentasi proyek (`docs/`).
-+ **Perintah Kompilasi:** Masuk ke direktori `src/` melalui terminal, lalu jalankan perintah kompilasi berikut:
-  ```printah
-  gcc main.c -o main
-  ```
-+ **Cara Menjalankan Aplikasi:**Setelah proses kompilasi menghasilkan file main.exe, jalankan program di terminal menggunakan lambang run oada kanan pojok atas atau juga bisa menggunakan 
-```menjalankan
-.\main
-```
++ **Perintah Kompilasi:** Masuk ke direktori `src/` melalui terminal, lalu jalankan perintah kompilasi berikut: `gcc main.c -o main`
++ **Cara Menjalankan Aplikasi:**Setelah proses kompilasi menghasilkan file main.exe, jalankan program di terminal menggunakan lambang run oada kanan pojok atas atau juga bisa menggunakan `.\main`
+
 ### 2. Alur Penggunaan Program
 Saat pertama kali dijalankan, program otomatis memuat 5 data barang awal (`Beras_Premium`, `Mie_Instant`, `Sabun_Mandi`, `Pasta_Gigi`, dan `Minyak_Goreng`) lalu menampilkan daftar menu utama (`=== KOSSTOCK (5 Barang) ===`):
 1. Melihat Daftar Stok (`Pilih: 1`): Menampilkan seluruh rincian barang (ID, nama, jumlah stok, batas minimal) beserta status ketersediaannya (Menipiss atau Aman).
@@ -67,12 +62,11 @@ Saat pertama kali dijalankan, program otomatis memuat 5 data barang awal (`Beras
 
 ## Video Presentasi
 
-+ Link Vidio penjelasan (Max.3 menit ) : [Youtube penjelsan](https://youtu.be/hSH4oLGHqhY?si=vX9nFGIlJE6HlylD)
-
++ Link Vidio : [Youtube penjelsan] (https://youtu.be/YGDXgcP7fNc?si=0hHgiqP9v3YfFitl)
 ---
 
 ## Keterbatasan program dan sumber pustaka/kode yang digunakan.
 
 + **Keterbatasan :** Program ini masih punya beberapa keterbatasan dalam penggunaannya sehari-hari. Pertama, semua data yang sudah dimasukkan atau diubah tidak akan tersimpan secara permanen dan bakal langsung hilang begitu program ditutup atau diakhiri. Saat input data baru pun, penulisan nama barangnya agak ribet karena tidak mendukung penggunaan spasi maupun angka, jadi mau tidak mau harus pakai garis bawah (_) sebagai pengganti spasi. Selain itu, kalau ada kesalahan input atau perubahan data, nama barang dan batas minimal stoknya tidak bisa diedit lagi setelah ditambahkan, bahkan daftar barang yang sudah tercantum juga tidak bisa dihapus. Untuk urusan pengelolaan stok, program ini belum bisa melakukan pengurangan stok secara otomatis setiap harinya, sehingga pengguna harus selalu memperbarui jumlahnya secara manual setiap kali barang dipakai atau dibeli. Terakhir, fitur pencariannya juga masih terbatas karena belum bisa mencari barang berdasarkan kata kunci nama.
 
-+ **Sumber Pustaka :** **(`<stdio.h>` dan `<string.h>`):** Digunakan untuk fungsi input/output terminal (`printf`, `scanf`, `getchar`) serta fungsi manipulasi string (`strcpy`) pada pengisian data awal.
++ **Sumber Pustaka :** **(`<stdio.h>` dan `<string.h>`):** Digunakan untuk fungsi input/output terminal (`printf`, `scanf`, `getchar`) dan juga string (`strcpy`) pada pengisian data awal.

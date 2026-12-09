@@ -3,7 +3,7 @@
 ## **1. Flowchart**
 Berikut adalah Flowchart dari progam yang akan saya bagun :
 
-![Flowchart](flowchart_4.jpg)
+![Flowchart](flowchart_New.drawio.png)
 
 ---
 
